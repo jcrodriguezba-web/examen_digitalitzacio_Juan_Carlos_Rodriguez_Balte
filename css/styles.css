@@ -1,19 +1,28 @@
 body{
-    text-align: center;
+    background-color: greenyellow;
     flex: auto;
     margin: auto;
+    display: flex;
 }
 
 .navegador{
+    text-align: justify;
     background-color: crimson;
-    margin: auto;
+    margin: 4rem;
     color: #fff;
-    width: 8rem;
+    display: flex;
     padding: 4rem;
 }
 
 .imagenes{
+    display: flex;
     margin: auto;
     width: 100rem;
     padding: 2rem;
+}
+
+.inputs{
+    display: flex;
+    margin: 2rem;
+    padding: auto;
 }
