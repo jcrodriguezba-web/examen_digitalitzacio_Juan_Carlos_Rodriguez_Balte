@@ -1,0 +1,21 @@
+body{
+    background-color: black;
+    color: white;
+    text-align: center;
+    align-content: center;
+    flex: auto;
+    margin: auto;
+}
+
+.navegador{
+    background-color: crimson;
+    color: #fff;
+    width: 4rem;
+    text-align: center;
+    padding: 2rem;
+}
+
+.imagenes{
+    margin: auto;
+    width: 80rem;
+}
