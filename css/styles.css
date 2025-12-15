@@ -2,7 +2,6 @@ body{
     background-color: greenyellow;
     flex: auto;
     margin: auto;
-    display: flex;
 }
 
 .navegador{
